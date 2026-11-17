@@ -103,6 +103,12 @@ I ran the same job with `purchase_month=2018-04`. Bronze loaded 6,939 orders, an
 
 ![Gold report after the April backfill, showing April alongside the previous three months](docs/screenshots/gold-after-april-backfill.png)
 
+## What I learned
+
+- I learned how to keep raw data in Bronze, clean and join it in Silver, and summarize it in Gold for reporting.
+- I learned how to pass a month into a Databricks job and use Delta Lake's `REPLACE WHERE` to reload that batch without double-counting orders.
+- I learned how to check that a join preserves one row per order and that Gold's monthly totals match Silver.
+
 ## Data attribution
 
 The orders and customers CSVs are from the Brazilian E-Commerce Public Dataset by Olist and are included in their original form. The dataset is licensed under CC BY-NC-SA 4.0. [Olist dataset on Kaggle](https://www.kaggle.com/olistbr/brazilian-ecommerce/home/) · [Dataset license](https://creativecommons.org/licenses/by-nc-sa/4.0/)

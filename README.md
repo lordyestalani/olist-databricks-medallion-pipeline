@@ -1,5 +1,7 @@
 # Simple Olist Databricks Medallion Pipeline
 
+![Databricks Jobs][tech-databricks-jobs] ![Spark SQL][tech-spark-sql] ![Delta Lake][tech-delta-lake] ![Unity Catalog][tech-unity-catalog]
+
 This project demonstrates a simple Bronze, Silver, and Gold pipeline in Databricks Free Edition using Olist orders and customers. A Databricks job loads one purchase month at a time, joins orders to customer records, and refreshes a Gold table for reporting on order volume and late deliveries by customer state. I tested the job by reloading January without double-counting orders and adding April as a new month.
 
 ## What the catalog looks like
@@ -112,3 +114,8 @@ I ran the same job with `purchase_month=2018-04`. Bronze loaded 6,939 orders, an
 ## Data attribution
 
 The orders and customers CSVs are from the Brazilian E-Commerce Public Dataset by Olist and are included in their original form. The dataset is licensed under CC BY-NC-SA 4.0. [Olist dataset on Kaggle](https://www.kaggle.com/olistbr/brazilian-ecommerce/home/) · [Dataset license](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[tech-databricks-jobs]: https://img.shields.io/badge/Databricks%20Jobs-FF3621?style=flat-square&logo=databricks&logoColor=white
+[tech-delta-lake]: https://img.shields.io/badge/Delta%20Lake-003B5C?style=flat-square
+[tech-spark-sql]: https://img.shields.io/badge/Spark%20SQL-E25A1C?style=flat-square&logo=apachespark&logoColor=white
+[tech-unity-catalog]: https://img.shields.io/badge/Unity%20Catalog-FF3621?style=flat-square

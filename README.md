@@ -51,6 +51,11 @@ One Olist order with ID starting `7e257955` was placed on **January 16, 2018**. 
 
 The January state report shows **12 late deliveries out of 36 eligible deliveries** for Alagoas, a late rate of **33.33%**. This order is one of those 12.
 
+## How the stack is used
+
+- **Source and storage.** Unity Catalog organizes the managed source volume and the Bronze, Silver, and Gold Delta Lake tables.
+- **Transform and run.** Spark SQL loads monthly batches, joins orders to customers, and aggregates delivery metrics. Databricks Jobs passes the purchase month and runs the notebooks in sequence.
+
 ## Run the project
 
 ### 1. Set up the workspace
